@@ -59,5 +59,10 @@ package TP03_introOOP;
 
 	        // H. Static counter
 	        System.out.println("Total books created: " + Book.getBookCount());
+	     // Create Book 4 - Task 2
+	        Book Book4 = new Book("The Alchemist", "Paulo Coelho", 1800, 2018, 208);
+
+	        System.out.println("\n=== Book 4 after valid price update ===");
+	        Book4.displayInfo();
 	    }
 	}
