@@ -82,5 +82,17 @@ package TP03_introOOP;
 
 	     Book4.setYear(2010);
 	     Book4.displayInfo();
+
+	  // Task 4: Test isLongBook()
+
+	     System.out.println("Is Book 1 long? " + book1.isLongBook());
+
+	     System.out.println("Is Book 2 long? " + book2.isLongBook());
+
+	     System.out.println("Is Book 3 long? " + book3.isLongBook());
+
+	     System.out.println("Is Book 4 long? " + Book4.isLongBook());
+
+
 	    }
 	}
