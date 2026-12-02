@@ -64,5 +64,23 @@ package TP03_introOOP;
 
 	        System.out.println("\n=== Book 4 after valid price update ===");
 	        Book4.displayInfo();
+	     // Task 03: Full Validation Test
+
+	     // Test invalid values
+	     Book4.setPages(-5);
+	     Book4.displayInfo();
+
+	     Book4.setPages(0);
+	     Book4.displayInfo();
+
+	     Book4.setYear(2035);
+	     Book4.displayInfo();
+
+	     // Test valid values
+	     Book4.setPages(350);
+	     Book4.displayInfo();
+
+	     Book4.setYear(2010);
+	     Book4.displayInfo();
 	    }
 	}
