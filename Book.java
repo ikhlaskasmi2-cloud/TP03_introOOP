@@ -125,5 +125,8 @@ public class Book {
     public static void resetCounter() {
         bookCount = 0;
         System.out.println("Book counter has been reset.");
-    }
-}
+               }
+    //tact4
+    public boolean isLongBook() {
+        return pages > 300;
+    }    }
